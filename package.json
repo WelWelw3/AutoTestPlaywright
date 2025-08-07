@@ -1,11 +1,11 @@
 {
-  "name": "autotestplaywhight",
+  "name": "AutoTestPlaywhight",
   "version": "1.0.0",
-  "description": "",
+  "description": "Auto teste Playwright para buscar o termo Pacto Soluções no Yahoo e Buscar a data de atualização do termo de segurança do UOL",
   "main": "uol_termo.spec.js",
   "scripts": {},
   "keywords": [],
-  "author": "",
+  "author": "Welington",
   "license": "ISC",
   "devDependencies": {
     "@playwright/test": "^1.54.2",
